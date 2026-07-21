@@ -7,7 +7,7 @@ for the length of the session.
 
 ## 🚀 Live Demo
 
-Live App: _add your Streamlit Cloud URL here after deploying_
+Live App:https://abubakr-chatbot.streamlit.app/
 
 ## ✨ Features
 
