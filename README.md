@@ -7,7 +7,7 @@ for the length of the session.
 
 ## 🚀 Live Demo
 
-Live App: _add your Streamlit Cloud URL here after deploying_
+Live App:https://abubakr-chatbot.streamlit.app/
 
 ## ✨ Features
 
@@ -78,37 +78,6 @@ Groq API (selected model)
     ▼
 Streamed Response → Displayed in chat → Saved to session history
 ```
-
-## ⚙️ Setup & Run Locally
-
-```bash
-git clone https://github.com/YOUR-USERNAME/groq-chatbot.git
-cd groq-chatbot
-pip install -r requirements.txt
-```
-
-Create a `.env` file in the project root:
-```
-GROQ_API_KEY=your-key-here
-```
-
-Get a free key at console.groq.com/keys.
-
-Run the app:
-```bash
-streamlit run app.py
-```
-
-## ☁️ Deploy to Streamlit Cloud
-
-1. Push this repo to GitHub (already done if you're reading this on GitHub 🙂).
-2. Go to share.streamlit.io, sign in with GitHub.
-3. Click **New app**, select this repo, branch, and set main file to `app.py`.
-4. Under **Advanced settings → Secrets**, add:
-   ```toml
-   GROQ_API_KEY = "your-key-here"
-   ```
-5. Click **Deploy**.
 
 ## ⚠️ Known Limitation
 
